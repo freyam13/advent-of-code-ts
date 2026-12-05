@@ -26,6 +26,12 @@ cd 2026/day_one
 npx tsx solution.ts
 ```
 
+### Zed
+
+- **Run:** **F5** (global: **Run TypeScript (tsx, cwd=file dir)**) or `task: spawn` → **AoC: run solution (tsx)**. Uses the day folder as `cwd` so `input.txt` works.
+- **Debug:** breakpoints in the gutter → **F4** → **AoC: debug solution (tsx)**.
+- **`Cmd+.`** only works when Zed has code actions (e.g. tests with gutter ▶). Plain `solution.ts` has none—that is expected.
+
 ## Fetching inputs
 
 Personalized inputs require a logged-in session cookie.
