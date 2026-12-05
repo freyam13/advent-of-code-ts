@@ -3,7 +3,14 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 YEAR="${1:-2026}"
-END_DAY="${2:-25}"
+END_DAY="${2:-12}"
+
+if [[ -f "$ROOT/.env" ]]; then
+  set -a
+  # shellcheck source=/dev/null
+  source "$ROOT/.env"
+  set +a
+fi
 
 if [[ -z "${AOC_SESSION:-}" ]]; then
   echo "Set AOC_SESSION to your adventofcode.com session cookie." >&2

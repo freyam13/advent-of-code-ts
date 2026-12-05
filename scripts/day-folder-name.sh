@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# maps 1-25 to day_one, day_two, ... day_twenty_five
+# maps 1-12 to day_one, day_two, ... day_twelve
 case "$1" in
   1) echo day_one ;;
   2) echo day_two ;;
@@ -13,18 +13,5 @@ case "$1" in
   10) echo day_ten ;;
   11) echo day_eleven ;;
   12) echo day_twelve ;;
-  13) echo day_thirteen ;;
-  14) echo day_fourteen ;;
-  15) echo day_fifteen ;;
-  16) echo day_sixteen ;;
-  17) echo day_seventeen ;;
-  18) echo day_eighteen ;;
-  19) echo day_nineteen ;;
-  20) echo day_twenty ;;
-  21) echo day_twenty_one ;;
-  22) echo day_twenty_two ;;
-  23) echo day_twenty_three ;;
-  24) echo day_twenty_four ;;
-  25) echo day_twenty_five ;;
   *) exit 1 ;;
 esac

@@ -4,7 +4,7 @@ Advent of Code — TypeScript
 
 - [Advent of Code](https://adventofcode.com/)
 - **2025** — last year's solutions (`2025/day_*`)
-- **2026** — current year (`2026/day_*`)
+- **2026** — current year, **12 days** Dec 1–12 (`2026/day_one` … `day_twelve`)
 
 ## Layout
 
@@ -38,4 +38,4 @@ set -a && source .env && set +a
 ./scripts/fetch-inputs.sh 2026 5
 ```
 
-Increase the day argument as new puzzles unlock (e.g. `25` in December).
+The event has **12** puzzle days; use `12` as the second argument once they're all published.
