@@ -9,9 +9,9 @@ Advent of Code — TypeScript
 ## Layout
 
 ```
-utilities.ts          # shared helpers (repo-wide)
-2025/utilities.ts     # year module
-2026/utilities.ts
+utilities.ts          # optional repo-wide helpers (empty for now)
+2025/utilities.ts     # year module (YEAR, MAX_DAY)
+2026/utilities.ts     # grid helpers (neighbors, inBounds)
 2026/day_one/
   puzzle.md           # puzzle text (when fetched)
   test_input.txt      # examples from the puzzle (optional)
